@@ -196,14 +196,14 @@ The testbench prints **PASS** or **FAIL** and dumps a VCD file for waveform insp
 
 | Role | Name |
 |---|---|
-| Project Guide | _<Guide name>_ |
-| Team members | _<Name 1>, <Name 2>, <Name 3>_ |
-| Institution | _<College / Department>_ |
+| Project Guide | INTERNET  |
+| Team members | POLA HARSHA VARDHAN , PUNEETH |
+| Institution | JNTUACEP -ELECTRONICS DEPARTMENT  |
 
 ## References
 1. R. Beaulieu et al., *The SIMON and SPECK Families of Lightweight Block Ciphers*, IACR Cryptology ePrint Archive, 2013/404.
 2. NSA, *Simon and Speck* specification and test vectors.
 
-## License
-Released under the [MIT License](LICENSE).
+
+
 # 64_bit_simon_encryption
