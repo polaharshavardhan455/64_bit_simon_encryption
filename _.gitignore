@@ -1,0 +1,19 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.out
+sim/simon_tb
+
+# Tool files
+*.log
+*.jou
+*.wdb
+work/
+xsim.dir/
+transcript
+*.wlf
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
